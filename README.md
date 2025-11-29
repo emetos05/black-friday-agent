@@ -38,7 +38,7 @@ The main agent `DealsCoordinator` is a SequentialAgent that orchestrates the wor
 
 **Analyst Agent** - The `AnalystAgent` receives the deal findings and filters prices, sorts and presents data in JSON format. It is powered by `gemini-2.5-pro` model and uses `load_memory` built-in tool to decide when to search memory.
 
-**Notifier Agent** - The `NotificationManager` is responsible for formatting the final response into HTML table. The agent is powered by `gemini-2.5-flash` model and equipped with `send_email` custom tool to send the table in an email.
+**Notifier Agent** - The `NotificationManager` is responsible for formatting the final response into HTML table. The agent is powered by `gemini-2.5-pro` model and equipped with `send_email` custom tool to send the table in an email.
 
 ### Tools
 
