@@ -1,0 +1,15 @@
+---
+title: Black Friday Deals Agent
+---
+flowchart LR
+    input([User Input])
+    sub-agent1(DealsAgent)
+    sub-agent2(AnalystAgent)
+    sub-agent3(NotificationManager)
+    output([Output])
+    %% style input fill:#fff, color:#000
+    %% style output fill:#fff, color:#000
+    style sub-agent1 fill:#bbf
+    style sub-agent2 fill:#f9f
+    style sub-agent3 fill:#ff9
+    input-->sub-agent1-->|deals_findings|sub-agent2-->|analyst_result|sub-agent3-->|final_response|output
